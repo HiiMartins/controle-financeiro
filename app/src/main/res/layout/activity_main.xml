@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="72dp"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:text="@string/app_name"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:id="@+id/subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"
+        android:text="Mantenha o controle das suas finanças!"
+        android:textColor="?android:attr/colorActivatedHighlight"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/imageMenu"
+        android:layout_width="139dp"
+        android:layout_height="197dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="30dp"
+        android:src="@android:drawable/ic_menu_edit" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="?android:attr/colorAccent"
+        android:text="Começar!"
+        android:textColor="@color/white"
+        android:textSize="18sp" />
+
+
+    <TextView
+        android:id="@+id/dica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="Toque no botão para iniciar sua primeira transação"
+        android:textColor="?android:attr/colorActivatedHighlight"
+        android:textSize="12sp" />
+
+
+
+
+
+</LinearLayout>
